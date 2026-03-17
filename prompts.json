@@ -1,0 +1,26 @@
+[
+    {
+        "text": "Artificial intelligence is transforming many industries by automating tasks and providing insights.",
+        "human_score": 0.3
+    },
+    {
+        "text": "Climate change is a global challenge that requires cooperation from all countries.",
+        "human_score": 0.2
+    },
+    {
+        "text": "Python is a popular programming language for data science and machine learning.",
+        "human_score": 0.1
+    },
+    {
+        "text": "Renewable energy sources like solar and wind are essential for a sustainable future.",
+        "human_score": 0.88
+    },
+    {
+        "text": "Regular exercise and a balanced diet are key factors in maintaining good health.",
+        "human_score": 0.92
+    },
+    {
+        "text": "Space exploration has led to many technological advancements that benefit society.",
+        "human_score": 0.87
+    }
+]
